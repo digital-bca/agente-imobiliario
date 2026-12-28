@@ -1,0 +1,9 @@
+[
+  {"id": "L01", "finalidade": "locacao", "titulo": "Apartamento com varanda", "bairro": "Centro", "quartos": 2, "preco": 1500, "link": "https://exemplo.com/imoveis/L01"},
+  {"id": "L02", "finalidade": "locacao", "titulo": "Casa com quintal", "bairro": "Cônego", "quartos": 3, "preco": 2400, "link": "https://exemplo.com/imoveis/L02"},
+  {"id": "L03", "finalidade": "locacao", "titulo": "Studio mobiliado", "bairro": "Centro", "quartos": 1, "preco": 1100, "link": "https://exemplo.com/imoveis/L03"},
+  {"id": "L04", "finalidade": "locacao", "titulo": "Apartamento perto da praça", "bairro": "Olaria", "quartos": 2, "preco": 1300, "link": "https://exemplo.com/imoveis/L04"},
+  {"id": "V01", "finalidade": "venda", "titulo": "Casa em condomínio", "bairro": "Cônego", "quartos": 4, "preco": 890000, "link": "https://exemplo.com/imoveis/V01"},
+  {"id": "V02", "finalidade": "venda", "titulo": "Apartamento reformado", "bairro": "Centro", "quartos": 3, "preco": 420000, "link": "https://exemplo.com/imoveis/V02"},
+  {"id": "V03", "finalidade": "venda", "titulo": "Casa térrea", "bairro": "Olaria", "quartos": 2, "preco": 310000, "link": "https://exemplo.com/imoveis/V03"}
+]
